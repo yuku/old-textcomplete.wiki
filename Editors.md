@@ -1,1 +1,2 @@
+- [Textarea](https://github.com/yuku-t/textcomplete/blob/master/src/textarea.js): Built-in editor for textarea elements.
 - [textcomplete.codemirror](https://github.com/yuku-t/textcomplete.codemirror): A textcomplete editor for CodeMirror.
